@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "6979f1d169dd90a0cd3d034f"
+  },
+  "image": "http://example.image.jpg",
+  "title": "news title 2580",
+  "description": "new description",
+  "publisher": "by SSWB",
+  "createdAt": {
+    "$date": "2026-01-28T11:24:01.339Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-28T11:24:01.340Z"
+  },
+  "__v": 0
+}]
